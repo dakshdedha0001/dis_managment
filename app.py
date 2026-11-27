@@ -174,8 +174,7 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
-if "theme_mode" not in st.session_state:
-    st.session_state.theme_mode = "🌙 Night Mode (Dark)"
+is_dark = False  # single light theme
 
 # --- SIDEBAR ---
 with st.sidebar:
@@ -183,14 +182,6 @@ with st.sidebar:
     st.caption("Precision AI Diagnostic Platform")
     st.divider()
     
-    theme_choice = st.radio(
-        "🌓 Display Mode / दृश्य मोड",
-        ["🌙 Night Mode (Dark)", "☀️ Day Mode (Light)"],
-        index=0 if st.session_state.theme_mode == "🌙 Night Mode (Dark)" else 1,
-        key="theme_radio"
-    )
-    st.session_state.theme_mode = theme_choice
-    is_dark = "Night" in theme_choice
     
     st.divider()
     selected_lang = st.selectbox("🌐 Language / भाषा", list(TRANSLATIONS.keys()), index=0)
@@ -211,131 +202,35 @@ with st.sidebar:
     st.write("• **Test Accuracy:** `98.1% ± 0.7` (held-out test set, 3 seeds)")
     st.write("• **Inference Latency:** `3.3 ms / image (CPU)`")
 
-# --- STYLING ---
-if is_dark:
-    st.markdown(
-        """
-        <style>
-            .stApp {
-                background: linear-gradient(135deg, #090d16 0%, #0f172a 50%, #0d1e18 100%);
-                color: #f1f5f9;
-            }
-            [data-testid="stSidebar"] {
-                background: #09130e !important;
-                border-right: 1px solid rgba(16, 185, 129, 0.2);
-            }
-            [data-testid="stSidebar"] * {
-                color: #f1f5f9 !important;
-            }
-            .hero-container {
-                background: linear-gradient(135deg, rgba(16, 185, 129, 0.15) 0%, rgba(6, 78, 59, 0.4) 100%);
-                border: 1px solid rgba(16, 185, 129, 0.35);
-                border-radius: 14px;
-                padding: 1.6rem 2rem;
-                margin-bottom: 1.5rem;
-                box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
-            }
-            .hero-title {
-                color: #34d399 !important;
-                font-size: 2.3rem;
-                font-weight: 800;
-                margin: 0 0 6px 0;
-            }
-            .hero-sub {
-                color: #94a3b8 !important;
-                font-size: 1.05rem;
-                margin: 0;
-            }
-            .metric-badge {
-                display: inline-block;
-                background: rgba(16, 185, 129, 0.2);
-                border: 1px solid rgba(52, 211, 153, 0.4);
-                color: #a7f3d0 !important;
-                padding: 4px 12px;
-                border-radius: 999px;
-                font-size: 0.85rem;
-                font-weight: 700;
-                margin-right: 8px;
-                margin-top: 10px;
-            }
-            .stTabs [data-baseweb="tab"] {
-                background: rgba(15, 23, 42, 0.6) !important;
-                border: 1px solid rgba(255, 255, 255, 0.08) !important;
-                border-radius: 8px;
-                padding: 8px 16px;
-                color: #94a3b8 !important;
-            }
-            .stTabs [aria-selected="true"] {
-                background: #059669 !important;
-                color: #ffffff !important;
-                border: 1px solid #10b981 !important;
-            }
-        </style>
-        """,
-        unsafe_allow_html=True
-    )
-else:
-    st.markdown(
-        """
-        <style>
-            .stApp {
-                background: linear-gradient(135deg, #f8fafc 0%, #f0fdf4 50%, #fdfbf7 100%);
-                color: #0f172a;
-            }
-            [data-testid="stSidebar"] {
-                background: #0f291e !important;
-                border-right: 1px solid rgba(22, 101, 52, 0.2);
-            }
-            [data-testid="stSidebar"] * {
-                color: #f1fdf5 !important;
-            }
-            .hero-container {
-                background: linear-gradient(135deg, #0f291e 0%, #166534 100%);
-                border: 1px solid rgba(22, 101, 52, 0.25);
-                border-radius: 14px;
-                padding: 1.6rem 2rem;
-                margin-bottom: 1.5rem;
-                box-shadow: 0 12px 30px rgba(15, 41, 30, 0.12);
-            }
-            .hero-title {
-                color: #ffffff !important;
-                font-size: 2.3rem;
-                font-weight: 800;
-                margin: 0 0 6px 0;
-            }
-            .hero-sub {
-                color: #dcfce7 !important;
-                font-size: 1.05rem;
-                margin: 0;
-            }
-            .metric-badge {
-                display: inline-block;
-                background: rgba(255, 255, 255, 0.2);
-                border: 1px solid rgba(255, 255, 255, 0.4);
-                color: #ffffff !important;
-                padding: 4px 12px;
-                border-radius: 999px;
-                font-size: 0.85rem;
-                font-weight: 700;
-                margin-right: 8px;
-                margin-top: 10px;
-            }
-            .stTabs [data-baseweb="tab"] {
-                background: #ffffff !important;
-                border: 1px solid #cbd5e1 !important;
-                border-radius: 8px;
-                padding: 8px 16px;
-                color: #334155 !important;
-            }
-            .stTabs [aria-selected="true"] {
-                background: #166534 !important;
-                color: #ffffff !important;
-                border: 1px solid #166534 !important;
-            }
-        </style>
-        """,
-        unsafe_allow_html=True
-    )
+# --- STYLING (light theme only) ---
+st.markdown(
+    """
+    <style>
+        .stApp { background: #F7F9FC; color: #1F2937; }
+        [data-testid="stSidebar"] { background: #FFFFFF !important; border-right: 1px solid #DCE5F2; }
+        [data-testid="stSidebar"] h2, [data-testid="stSidebar"] h3 { color: #0B2A5B !important; }
+        .hero-container {
+            background: linear-gradient(135deg, #0B2A5B 0%, #1F4E9E 100%);
+            border-radius: 14px; padding: 1.6rem 2rem; margin-bottom: 1.5rem;
+            box-shadow: 0 10px 24px rgba(11, 42, 91, 0.15);
+        }
+        .hero-title { color: #FFFFFF !important; font-size: 2.3rem; font-weight: 800; margin: 0 0 6px 0; }
+        .hero-sub { color: #DCE5F2 !important; font-size: 1.05rem; margin: 0; }
+        .metric-badge {
+            display: inline-block; background: rgba(255, 255, 255, 0.14); border: 1px solid rgba(255, 255, 255, 0.35);
+            color: #FFFFFF !important; padding: 4px 12px; border-radius: 999px; font-size: 0.85rem;
+            font-weight: 700; margin-right: 8px; margin-top: 10px;
+        }
+        .stTabs [data-baseweb="tab"] {
+            background: #FFFFFF !important; border: 1px solid #DCE5F2 !important; border-radius: 8px;
+            padding: 8px 16px; color: #334155 !important;
+        }
+        .stTabs [aria-selected="true"] { background: #1F4E9E !important; color: #FFFFFF !important; border: 1px solid #1F4E9E !important; }
+        .stTabs [aria-selected="true"] p { color: #FFFFFF !important; }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
 
 st.markdown(
     f"""
@@ -398,7 +293,7 @@ with tab_diag:
     
     with col_upload:
         st.markdown(f"### 📷 {T['upload_label']}")
-        input_type = st.radio("Input Source / इनपुट माध्यम", ["📸 Live Camera Capture", "📁 Upload Image", "🌾 Dataset Sample"], horizontal=True)
+        input_type = st.radio("Input Source / इनपुट माध्यम", ["📸 Live Camera Capture", "📁 Upload Image", "🌾 Dataset Sample"], index=2, horizontal=True)
         
         leaf_img = None
         img_name = ""
@@ -424,7 +319,7 @@ with tab_diag:
                     img_name = picked_file.name
         
         if leaf_img:
-            st.image(leaf_img, caption=f"Selected: {img_name}", use_container_width=True)
+            st.image(leaf_img, caption=f"Selected: {img_name}", width="stretch")
         else:
             st.info("👆 Use Camera, Upload an image or pick a demo sample to start diagnosis.")
             
@@ -450,7 +345,7 @@ with tab_diag:
                     <h2 style="color: {color}; margin: 6px 0 8px 0; font-size: 1.8rem;">{label}</h2>
                     <p style="color: {text_color}; font-size: 0.95rem; margin-bottom: 12px;"><strong>Summary:</strong> {T['summary'].get(label, '')}</p>
                     <div style="background: {'rgba(255,255,255,0.05)' if is_dark else '#f8fafc'}; border: 1px solid {'rgba(255,255,255,0.1)' if is_dark else '#e2e8f0'}; border-radius: 8px; padding: 12px;">
-                        <h4 style="margin: 0 0 8px 0; color: {'#34d399' if is_dark else '#166534'};">💡 Actionable Treatment Plan:</h4>
+                        <h4 style="margin: 0 0 8px 0; color: {'#34d399' if is_dark else '#1F4E9E'};">💡 Actionable Treatment Plan:</h4>
                         <ul style="margin: 0; padding-left: 20px;">
                             {actions_list_html}
                         </ul>
@@ -468,7 +363,7 @@ with tab_diag:
             st.dataframe(
                 res["scores"],
                 hide_index=True,
-                use_container_width=True,
+                width="stretch",
                 column_config={"Probability (%)": st.column_config.ProgressColumn("Probability (%)", min_value=0, max_value=100, format="%.2f%%")}
             )
 
@@ -480,7 +375,7 @@ with tab_data:
     - **Phase 2 Expansion:** Tomato, Wheat, Corn using the same Transfer Learning architecture.
     """)
     if (BASE_DIR / "figures" / "dataset_split.png").exists():
-        st.image(str(BASE_DIR / "figures" / "dataset_split.png"), use_container_width=True)
+        st.image(str(BASE_DIR / "figures" / "dataset_split.png"), width="stretch")
 
 with tab_lab:
     st.subheader("🧪 Training Lab & Hyperparameters")
@@ -491,16 +386,16 @@ with tab_lab:
     - **Evaluation:** Stratified 70/15/15 split; 323-image held-out test set; 3 seeds
     """)
     if TRAINING_CURVES.exists():
-        st.image(str(TRAINING_CURVES), caption="Accuracy and loss (seed 42; fine-tuning starts at epoch 11)", use_container_width=True)
+        st.image(str(TRAINING_CURVES), caption="Accuracy and loss (seed 42; fine-tuning starts at epoch 11)", width="stretch")
 
 with tab_charts:
     st.subheader("📈 Statistical Evaluation & Benchmark Reports")
     r1, r2 = st.columns(2)
     if CONFUSION_MATRIX.exists():
-        r1.image(str(CONFUSION_MATRIX), caption="Confusion Matrix (held-out test set)", use_container_width=True)
+        r1.image(str(CONFUSION_MATRIX), caption="Confusion Matrix (held-out test set)", width="stretch")
     if ROC_CURVE.exists():
-        r2.image(str(ROC_CURVE), caption="Multi-Class ROC Curves", use_container_width=True)
+        r2.image(str(ROC_CURVE), caption="Multi-Class ROC Curves", width="stretch")
     
     st.divider()
     if BENCHMARK_CHART.exists():
-        st.image(str(BENCHMARK_CHART), caption="6 models trained on the same split: accuracy, size and CPU time", use_container_width=True)
+        st.image(str(BENCHMARK_CHART), caption="6 models trained on the same split: accuracy, size and CPU time", width="stretch")
