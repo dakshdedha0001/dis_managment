@@ -35,7 +35,7 @@ TRANSLATIONS = {
         "scan_title": "Leaf Scan & Diagnosis",
         "select_crop": "Target Crop",
         "select_lang": "Language / भाषा",
-        "upload_label": "Upload Potato Leaf Image (JPG / PNG)",
+        "upload_label": "Choose a leaf",
         "dataset_tab": "Dataset Overview",
         "train_tab": "Training Lab",
         "reports_tab": "Model Reports",
@@ -174,59 +174,84 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
-is_dark = False  # single light theme
+import re
+_EMOJI = re.compile("[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F\u200d]+")
+def clean(text):
+    """Strip emoji so labels read as plain, editorial text."""
+    return _EMOJI.sub("", text).strip()
 
 # --- SIDEBAR ---
 with st.sidebar:
-    st.markdown("## 🌿 Crop Management")
-    st.caption("Precision AI Diagnostic Platform")
-    st.divider()
-    
-    
-    st.divider()
-    selected_lang = st.selectbox("🌐 Language / भाषा", list(TRANSLATIONS.keys()), index=0)
+    st.markdown('<p class="side-title">Crop Disease<br>Management</p>', unsafe_allow_html=True)
+    st.markdown('<p class="side-sub">Potato leaf diagnosis and advisory</p>', unsafe_allow_html=True)
+    selected_lang = st.selectbox("Language / भाषा", list(TRANSLATIONS.keys()), index=0)
     T = TRANSLATIONS[selected_lang]
-    
-    st.divider()
-    st.markdown("### 🌾 Target Crop Selection")
-    crop_selected = st.selectbox(
-        "Active Crop Pipeline",
-        ["🥔 Potato (Phase 1 Active)", "🍅 Tomato (Phase 2 Ready)", "🌽 Corn / Maize (Phase 2)", "🌾 Wheat (Phase 2)"],
-        index=0
+    st.markdown(
+        """
+        <div class="spec">
+            <p class="eyebrow">About the model</p>
+            <dl>
+                <dt>Backbone</dt><dd>MobileNetV2, fine-tuned</dd>
+                <dt>Test accuracy</dt><dd>98.1% ± 0.7 <span>(3 seeds)</span></dd>
+                <dt>Model size</dt><dd>9.8 MB</dd>
+                <dt>CPU time</dt><dd>3.3 ms per image</dd>
+                <dt>Classes</dt><dd>Early Blight, Late Blight, Healthy</dd>
+            </dl>
+        </div>
+        """,
+        unsafe_allow_html=True,
     )
-    
-    st.divider()
-    st.markdown("### ⚡ Model Specifications")
-    st.write("• **Backbone:** `MobileNetV2`")
-    st.write("• **Model Size:** `9.75 MB`")
-    st.write("• **Test Accuracy:** `98.1% ± 0.7` (held-out test set, 3 seeds)")
-    st.write("• **Inference Latency:** `3.3 ms / image (CPU)`")
 
-# --- STYLING (light theme only) ---
+# --- STYLING (light, editorial) ---
 st.markdown(
     """
     <style>
-        .stApp { background: #F7F9FC; color: #1F2937; }
-        [data-testid="stSidebar"] { background: #FFFFFF !important; border-right: 1px solid #DCE5F2; }
-        [data-testid="stSidebar"] h2, [data-testid="stSidebar"] h3 { color: #0B2A5B !important; }
-        .hero-container {
-            background: linear-gradient(135deg, #0B2A5B 0%, #1F4E9E 100%);
-            border-radius: 14px; padding: 1.6rem 2rem; margin-bottom: 1.5rem;
-            box-shadow: 0 10px 24px rgba(11, 42, 91, 0.15);
+        @import url('https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+        html, body, .stApp, [class*="css"], .stMarkdown, p, li, label, input, textarea, button, [data-baseweb] {
+            font-family: 'IBM Plex Sans', system-ui, sans-serif;
         }
-        .hero-title { color: #FFFFFF !important; font-size: 2.3rem; font-weight: 800; margin: 0 0 6px 0; }
-        .hero-sub { color: #DCE5F2 !important; font-size: 1.05rem; margin: 0; }
-        .metric-badge {
-            display: inline-block; background: rgba(255, 255, 255, 0.14); border: 1px solid rgba(255, 255, 255, 0.35);
-            color: #FFFFFF !important; padding: 4px 12px; border-radius: 999px; font-size: 0.85rem;
-            font-weight: 700; margin-right: 8px; margin-top: 10px;
+        .stApp { background: #FBFAF7; color: #1A1A1A; }
+        header[data-testid="stHeader"] { background: transparent; }
+        h1, h2, h3, h4, .stMarkdown h1, .stMarkdown h2, .stMarkdown h3, .stMarkdown h4 {
+            font-family: 'Newsreader', Georgia, serif !important; color: #111111 !important;
+            font-weight: 500 !important; letter-spacing: -0.01em;
         }
-        .stTabs [data-baseweb="tab"] {
-            background: #FFFFFF !important; border: 1px solid #DCE5F2 !important; border-radius: 8px;
-            padding: 8px 16px; color: #334155 !important;
-        }
-        .stTabs [aria-selected="true"] { background: #1F4E9E !important; color: #FFFFFF !important; border: 1px solid #1F4E9E !important; }
-        .stTabs [aria-selected="true"] p { color: #FFFFFF !important; }
+        code, [data-testid="stMetricValue"] { font-family: 'IBM Plex Mono', monospace !important; }
+        [data-testid="stMetricValue"] { color: #111111; font-size: 1.7rem; }
+
+        [data-testid="stSidebar"] { background: #F3F1EB !important; border-right: 1px solid #E4E0D6; }
+        .side-title { font-family: 'Newsreader', Georgia, serif !important; font-size: 1.7rem !important; line-height: 1.1 !important; color: #111; margin: 0 0 6px !important; }
+        .side-sub { color: #6B6B6B; font-size: 0.9rem; margin: 0 0 1.4rem; }
+        .eyebrow { font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: #6B6B6B; margin: 0 0 8px; font-weight: 600; }
+        .spec { margin-top: 1.6rem; padding-top: 1.2rem; border-top: 1px solid #E4E0D6; }
+        .spec dl { margin: 0; }
+        .spec dt { font-size: 0.78rem; color: #6B6B6B; margin-top: 10px; }
+        .spec dd { margin: 0; font-size: 0.95rem; color: #111; font-weight: 500; }
+        .spec dd span { color: #6B6B6B; font-weight: 400; font-size: 0.82rem; }
+
+        .masthead { padding: 0.4rem 0 1.4rem; border-bottom: 1px solid #E4E0D6; margin-bottom: 1.2rem; }
+        .masthead h1 { font-size: 3rem !important; line-height: 1.05; margin: 6px 0 10px !important; padding: 0 !important; }
+        .masthead .lede { font-size: 1.08rem; color: #4A4A4A; max-width: 46rem; margin: 0; }
+        .facts { display: flex; flex-wrap: wrap; gap: 0; margin-top: 1.4rem; }
+        .fact { padding: 0 1.6rem; border-left: 1px solid #E4E0D6; }
+        .fact:first-child { padding-left: 0; border-left: none; }
+        .fact b { display: block; font-family: 'Newsreader', Georgia, serif; font-size: 1.7rem; font-weight: 500; color: #111; }
+        .fact small { font-size: 0.78rem; color: #6B6B6B; }
+
+        .stTabs [data-baseweb="tab-list"] { gap: 1.6rem; border-bottom: 1px solid #E4E0D6; }
+        .stTabs [data-baseweb="tab"] { background: transparent !important; padding: 10px 0 !important; color: #6B6B6B !important; }
+        .stTabs [data-baseweb="tab"] p { font-size: 0.98rem; }
+        .stTabs [aria-selected="true"], .stTabs [aria-selected="true"] p { color: #111111 !important; font-weight: 600; }
+        .stTabs [data-baseweb="tab-highlight"] { background: #111111 !important; }
+
+        .result { border-left: 3px solid var(--tone); padding: 0.2rem 0 0.2rem 1.2rem; margin: 0.4rem 0 1.4rem; }
+        .result .risk { color: var(--tone); font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600; margin: 0; }
+        .result h2 { font-size: 2.4rem !important; margin: 4px 0 8px !important; padding: 0 !important; }
+        .result .summary { color: #3A3A3A; font-size: 1rem; margin: 0 0 1rem; }
+        .result ol { margin: 0; padding-left: 1.2rem; }
+        .result li { margin-bottom: 6px; color: #1A1A1A; }
+        [data-testid="stImage"] img { border-radius: 4px; }
     </style>
     """,
     unsafe_allow_html=True,
@@ -234,14 +259,15 @@ st.markdown(
 
 st.markdown(
     f"""
-    <div class="hero-container">
-        <div class="hero-title">🌿 {T['title']}</div>
-        <div class="hero-sub">{T['subtitle']}</div>
-        <div>
-            <span class="metric-badge">🥔 Primary Crop: Potato Specialist</span>
-            <span class="metric-badge">⚡ 98.1% Test Accuracy</span>
-            <span class="metric-badge">⏱️ 3.3 ms CPU Latency</span>
-            <span class="metric-badge">🌐 Multilingual Advisory</span>
+    <div class="masthead">
+        <p class="eyebrow">Capstone ID 33 · Manav Rachna University</p>
+        <h1>{T['title']}</h1>
+        <p class="lede">{T['subtitle']}</p>
+        <div class="facts">
+            <div class="fact"><b>98.1%</b><small>test accuracy</small></div>
+            <div class="fact"><b>9.8 MB</b><small>model size</small></div>
+            <div class="fact"><b>3.3 ms</b><small>per image on CPU</small></div>
+            <div class="fact"><b>4</b><small>languages</small></div>
         </div>
     </div>
     """,
@@ -252,8 +278,10 @@ st.markdown(
 def load_deep_model():
     if MODEL_PATH.exists():
         m = load_model(MODEL_PATH, compile=False)
-        m(np.zeros((1, *IMG_SIZE, 3), dtype="float32"), training=False)  # warm-up so the first scan is not slow
-        return m
+        infer = tf.function(lambda x: m(x, training=False), reduce_retracing=True)  # compiled graph: no per-call overhead
+        for _ in range(3):
+            infer(tf.zeros((1, *IMG_SIZE, 3)))  # warm-up so the first scan is not slow
+        return infer
     return None
 
 model = load_deep_model()
@@ -269,7 +297,7 @@ def predict_leaf_disease(img):
         return None
     _, arr = preprocess_leaf(img)
     t0 = perf_counter()
-    preds = model(arr, training=False).numpy()[0]
+    preds = model(tf.constant(arr)).numpy()[0]
     lat = (perf_counter() - t0) * 1000
     top_idx = int(np.argmax(preds))
     label = CLASS_NAMES[top_idx]
@@ -280,97 +308,83 @@ def predict_leaf_disease(img):
     })
     return {"label": label, "conf": conf, "lat": lat, "scores": scores}
 
-# --- 4 CLEAN TABS (DEFENSE TAB REMOVED AS REQUESTED) ---
-tab_diag, tab_data, tab_lab, tab_charts = st.tabs([
-    f"🔬 {T['scan_title']}",
-    f"📊 {T['dataset_tab']}",
-    f"🧪 {T['train_tab']}",
-    f"📈 {T['reports_tab']}"
-])
+# --- TABS ---
+tab_diag, tab_data, tab_lab, tab_charts = st.tabs([T['scan_title'], T['dataset_tab'], T['train_tab'], T['reports_tab']])
 
 with tab_diag:
-    col_upload, col_result = st.columns([1.05, 0.95], gap="large")
-    
+    col_upload, col_result = st.columns([1, 1], gap="large")
+
     with col_upload:
-        st.markdown(f"### 📷 {T['upload_label']}")
-        input_type = st.radio("Input Source / इनपुट माध्यम", ["📸 Live Camera Capture", "📁 Upload Image", "🌾 Dataset Sample"], index=2, horizontal=True)
-        
+        st.markdown(f"### {clean(T['upload_label'])}")
+        input_type = st.radio("Input source", ["Camera", "Upload image", "Dataset sample"], index=2, horizontal=True)
+
         leaf_img = None
         img_name = ""
-        
-        if input_type == "📸 Live Camera Capture":
-            camera_file = st.camera_input("Take a photo of the potato leaf / पत्ती की फोटो खींचे", label_visibility="collapsed")
+
+        if input_type == "Camera":
+            camera_file = st.camera_input("Take a photo of the potato leaf", label_visibility="collapsed")
             if camera_file:
                 leaf_img = Image.open(camera_file)
-                img_name = "Live Camera Photo"
-        elif input_type == "📁 Upload Image":
+                img_name = "Camera photo"
+        elif input_type == "Upload image":
             uploaded = st.file_uploader("Upload leaf JPG/PNG", type=["jpg", "jpeg", "png"], label_visibility="collapsed")
             if uploaded:
                 leaf_img = Image.open(uploaded)
                 img_name = uploaded.name
         else:
-            selected_class = st.selectbox("Condition", list(CLASS_FOLDERS.keys()))
+            c1, c2 = st.columns(2)
+            selected_class = c1.selectbox("Condition", list(CLASS_FOLDERS.keys()))
             class_dir = DATASET_DIR / CLASS_FOLDERS[selected_class]
             if class_dir.exists():
                 samples = sorted(list(class_dir.glob("*.*")))[:8]
                 if samples:
-                    picked_file = st.selectbox("Sample", samples, format_func=lambda x: x.name)
+                    picked_file = c2.selectbox("Sample", samples, format_func=lambda x: f"Leaf {samples.index(x) + 1}")
                     leaf_img = Image.open(picked_file)
                     img_name = picked_file.name
-        
+
         if leaf_img:
-            st.image(leaf_img, caption=f"Selected: {img_name}", width="stretch")
+            st.image(leaf_img, width="stretch")
         else:
-            st.info("👆 Use Camera, Upload an image or pick a demo sample to start diagnosis.")
-            
+            st.caption("Take a photo, upload an image or pick a dataset sample to start.")
+
     with col_result:
-        st.markdown(f"### 📋 AI Diagnosis & Prescription")
+        st.markdown("### Diagnosis & treatment")
         if leaf_img and model:
             res = predict_leaf_disease(leaf_img)
             label = res["label"]
-            risk_label = T["risk_levels"].get(label, label)
-            
-            color = "#f59e0b" if label == "Early Blight" else ("#ef4444" if label == "Late Blight" else "#10b981")
-            card_bg = "rgba(15, 23, 42, 0.85)" if is_dark else "#ffffff"
-            text_color = "#f1f5f9" if is_dark else "#1e293b"
-            
-            actions_list_html = "".join([f"<li style='margin-bottom: 6px; color: {text_color};'>{act}</li>" for act in T["actions"].get(label, [])])
-            
+            risk_label = clean(T["risk_levels"].get(label, label))
+            tone = {"Early Blight": "#B7791F", "Late Blight": "#B23A2E", "Healthy": "#2F6B3B"}[label]
+            actions_html = "".join(f"<li>{act}</li>" for act in T["actions"].get(label, []))
+
             st.markdown(
                 f"""
-                <div style="background: {card_bg}; border: 2px solid {color}; border-radius: 12px; padding: 1.2rem; box-shadow: 0 10px 30px rgba(0,0,0,0.15); margin-bottom: 1rem;">
-                    <div style="background: {color}; color: white; display: inline-block; padding: 4px 12px; border-radius: 999px; font-weight: bold; font-size: 0.85rem; margin-bottom: 8px;">
-                        {risk_label}
-                    </div>
-                    <h2 style="color: {color}; margin: 6px 0 8px 0; font-size: 1.8rem;">{label}</h2>
-                    <p style="color: {text_color}; font-size: 0.95rem; margin-bottom: 12px;"><strong>Summary:</strong> {T['summary'].get(label, '')}</p>
-                    <div style="background: {'rgba(255,255,255,0.05)' if is_dark else '#f8fafc'}; border: 1px solid {'rgba(255,255,255,0.1)' if is_dark else '#e2e8f0'}; border-radius: 8px; padding: 12px;">
-                        <h4 style="margin: 0 0 8px 0; color: {'#34d399' if is_dark else '#1F4E9E'};">💡 Actionable Treatment Plan:</h4>
-                        <ul style="margin: 0; padding-left: 20px;">
-                            {actions_list_html}
-                        </ul>
-                    </div>
+                <div class="result" style="--tone: {tone};">
+                    <p class="risk">{risk_label}</p>
+                    <h2>{label}</h2>
+                    <p class="summary">{T['summary'].get(label, '')}</p>
+                    <p class="eyebrow">Treatment plan</p>
+                    <ol>{actions_html}</ol>
                 </div>
                 """,
-                unsafe_allow_html=True
+                unsafe_allow_html=True,
             )
-            
+
             m_col1, m_col2 = st.columns(2)
-            m_col1.metric(T["confidence"], f"{res['conf']:.2f}%")
+            m_col1.metric(T["confidence"], f"{res['conf']:.1f}%")
             m_col2.metric(T["latency"], f"{res['lat']:.1f} ms")
-            
-            st.markdown("#### Probability Breakdown")
+
+            st.markdown("#### Probability by class")
             st.dataframe(
                 res["scores"],
                 hide_index=True,
                 width="stretch",
-                column_config={"Probability (%)": st.column_config.ProgressColumn("Probability (%)", min_value=0, max_value=100, format="%.2f%%")}
+                column_config={"Probability (%)": st.column_config.ProgressColumn("Probability (%)", min_value=0, max_value=100, format="%.1f%%")},
             )
 
 with tab_data:
-    st.subheader("🌾 Multi-Crop Dataset Structure")
+    st.subheader("Dataset")
     st.markdown("""
-    - **Current Phase 1 Specialist:** *Solanum tuberosum* (Potato) with **2,152 field images**.
+    - **Current Phase 1 Specialist:** *Solanum tuberosum* (Potato) with **2,152 leaf images (PlantVillage)**.
     - **Class Breakdown:** Early Blight (1,000), Late Blight (1,000), Healthy Foliage (152).
     - **Phase 2 Expansion:** Tomato, Wheat, Corn using the same Transfer Learning architecture.
     """)
@@ -378,7 +392,7 @@ with tab_data:
         st.image(str(BASE_DIR / "figures" / "dataset_split.png"), width="stretch")
 
 with tab_lab:
-    st.subheader("🧪 Training Lab & Hyperparameters")
+    st.subheader("Training setup")
     st.markdown("""
     - **Backbone:** MobileNetV2 with Depthwise Separable Convolutions
     - **Resolution:** $128 \times 128 \times 3$ RGB
@@ -389,7 +403,7 @@ with tab_lab:
         st.image(str(TRAINING_CURVES), caption="Accuracy and loss (seed 42; fine-tuning starts at epoch 11)", width="stretch")
 
 with tab_charts:
-    st.subheader("📈 Statistical Evaluation & Benchmark Reports")
+    st.subheader("Evaluation & benchmark")
     r1, r2 = st.columns(2)
     if CONFUSION_MATRIX.exists():
         r1.image(str(CONFUSION_MATRIX), caption="Confusion Matrix (held-out test set)", width="stretch")
