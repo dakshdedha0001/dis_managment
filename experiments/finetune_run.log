@@ -1,0 +1,184 @@
+/Users/dakshdedha/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Epoch 1/15
+48/48 - 9s - loss: 0.5556 - accuracy: 0.7689 - val_loss: 0.2458 - val_accuracy: 0.9040 - 9s/epoch - 185ms/step
+Epoch 2/15
+48/48 - 7s - loss: 0.2243 - accuracy: 0.9117 - val_loss: 0.2271 - val_accuracy: 0.9071 - 7s/epoch - 142ms/step
+Epoch 3/15
+48/48 - 7s - loss: 0.1812 - accuracy: 0.9323 - val_loss: 0.2912 - val_accuracy: 0.8885 - 7s/epoch - 140ms/step
+Epoch 4/15
+48/48 - 7s - loss: 0.1869 - accuracy: 0.9343 - val_loss: 0.3475 - val_accuracy: 0.8576 - 7s/epoch - 137ms/step
+Epoch 5/15
+48/48 - 7s - loss: 0.1524 - accuracy: 0.9396 - val_loss: 0.1344 - val_accuracy: 0.9505 - 7s/epoch - 156ms/step
+Epoch 6/15
+48/48 - 6s - loss: 0.1126 - accuracy: 0.9522 - val_loss: 0.1153 - val_accuracy: 0.9659 - 6s/epoch - 134ms/step
+Epoch 7/15
+48/48 - 6s - loss: 0.1140 - accuracy: 0.9575 - val_loss: 0.2963 - val_accuracy: 0.8824 - 6s/epoch - 130ms/step
+Epoch 8/15
+48/48 - 7s - loss: 0.1029 - accuracy: 0.9555 - val_loss: 0.1351 - val_accuracy: 0.9598 - 7s/epoch - 141ms/step
+Epoch 9/15
+48/48 - 7s - loss: 0.1060 - accuracy: 0.9615 - val_loss: 0.1522 - val_accuracy: 0.9536 - 7s/epoch - 138ms/step
+Epoch 10/15
+48/48 - 7s - loss: 0.0983 - accuracy: 0.9688 - val_loss: 0.2458 - val_accuracy: 0.9040 - 7s/epoch - 138ms/step
+Epoch 1/15
+48/48 - 10s - loss: 0.1299 - accuracy: 0.9515 - val_loss: 0.1179 - val_accuracy: 0.9659 - 10s/epoch - 205ms/step
+Epoch 2/15
+48/48 - 9s - loss: 0.0868 - accuracy: 0.9648 - val_loss: 0.1013 - val_accuracy: 0.9659 - 9s/epoch - 178ms/step
+Epoch 3/15
+48/48 - 9s - loss: 0.0690 - accuracy: 0.9728 - val_loss: 0.0608 - val_accuracy: 0.9752 - 9s/epoch - 184ms/step
+Epoch 4/15
+48/48 - 9s - loss: 0.0824 - accuracy: 0.9734 - val_loss: 0.1944 - val_accuracy: 0.9381 - 9s/epoch - 191ms/step
+Epoch 5/15
+48/48 - 10s - loss: 0.0868 - accuracy: 0.9608 - val_loss: 0.0774 - val_accuracy: 0.9721 - 10s/epoch - 216ms/step
+Epoch 6/15
+48/48 - 10s - loss: 0.0668 - accuracy: 0.9675 - val_loss: 0.0647 - val_accuracy: 0.9783 - 10s/epoch - 207ms/step
+Epoch 7/15
+48/48 - 15s - loss: 0.0535 - accuracy: 0.9814 - val_loss: 0.2166 - val_accuracy: 0.9350 - 15s/epoch - 308ms/step
+FT 42 0.9721362229102167 0.9419102194467374 {'Potato___Early_blight': 0.9867, 'Potato___Late_blight': 0.96, 'Potato___healthy': 0.9565}
+Epoch 1/15
+48/48 - 26s - loss: 0.5691 - accuracy: 0.7510 - val_loss: 0.2372 - val_accuracy: 0.9195 - 26s/epoch - 552ms/step
+Epoch 2/15
+48/48 - 447s - loss: 0.2497 - accuracy: 0.9110 - val_loss: 0.2458 - val_accuracy: 0.9009 - 447s/epoch - 9s/step
+Epoch 3/15
+48/48 - 11s - loss: 0.1694 - accuracy: 0.9369 - val_loss: 0.2012 - val_accuracy: 0.9257 - 11s/epoch - 230ms/step
+Epoch 4/15
+48/48 - 8s - loss: 0.1551 - accuracy: 0.9436 - val_loss: 0.1433 - val_accuracy: 0.9536 - 8s/epoch - 176ms/step
+Epoch 5/15
+48/48 - 7s - loss: 0.1334 - accuracy: 0.9429 - val_loss: 0.1410 - val_accuracy: 0.9536 - 7s/epoch - 147ms/step
+Epoch 6/15
+48/48 - 7s - loss: 0.1068 - accuracy: 0.9535 - val_loss: 0.1255 - val_accuracy: 0.9628 - 7s/epoch - 140ms/step
+Epoch 7/15
+48/48 - 6s - loss: 0.1465 - accuracy: 0.9489 - val_loss: 0.1535 - val_accuracy: 0.9350 - 6s/epoch - 130ms/step
+Epoch 8/15
+48/48 - 6s - loss: 0.0952 - accuracy: 0.9615 - val_loss: 0.1405 - val_accuracy: 0.9474 - 6s/epoch - 130ms/step
+Epoch 9/15
+48/48 - 6s - loss: 0.1003 - accuracy: 0.9602 - val_loss: 0.0929 - val_accuracy: 0.9659 - 6s/epoch - 134ms/step
+Epoch 10/15
+48/48 - 6s - loss: 0.0966 - accuracy: 0.9615 - val_loss: 0.1649 - val_accuracy: 0.9474 - 6s/epoch - 130ms/step
+Epoch 11/15
+48/48 - 6s - loss: 0.1100 - accuracy: 0.9568 - val_loss: 0.1148 - val_accuracy: 0.9690 - 6s/epoch - 125ms/step
+Epoch 12/15
+48/48 - 6s - loss: 0.0943 - accuracy: 0.9595 - val_loss: 0.1563 - val_accuracy: 0.9474 - 6s/epoch - 123ms/step
+Epoch 13/15
+48/48 - 6s - loss: 0.0886 - accuracy: 0.9675 - val_loss: 0.1447 - val_accuracy: 0.9567 - 6s/epoch - 118ms/step
+Epoch 1/15
+48/48 - 8s - loss: 0.0983 - accuracy: 0.9602 - val_loss: 0.1326 - val_accuracy: 0.9567 - 8s/epoch - 167ms/step
+Epoch 2/15
+48/48 - 7s - loss: 0.0574 - accuracy: 0.9768 - val_loss: 0.0965 - val_accuracy: 0.9690 - 7s/epoch - 146ms/step
+Epoch 3/15
+48/48 - 7s - loss: 0.0692 - accuracy: 0.9741 - val_loss: 0.1385 - val_accuracy: 0.9536 - 7s/epoch - 143ms/step
+Epoch 4/15
+48/48 - 7s - loss: 0.0606 - accuracy: 0.9714 - val_loss: 0.1304 - val_accuracy: 0.9628 - 7s/epoch - 141ms/step
+Epoch 5/15
+48/48 - 7s - loss: 0.0696 - accuracy: 0.9714 - val_loss: 0.1015 - val_accuracy: 0.9628 - 7s/epoch - 142ms/step
+Epoch 6/15
+48/48 - 7s - loss: 0.0451 - accuracy: 0.9788 - val_loss: 0.0941 - val_accuracy: 0.9690 - 7s/epoch - 143ms/step
+Epoch 7/15
+48/48 - 7s - loss: 0.0595 - accuracy: 0.9761 - val_loss: 0.0834 - val_accuracy: 0.9721 - 7s/epoch - 143ms/step
+Epoch 8/15
+48/48 - 7s - loss: 0.0426 - accuracy: 0.9814 - val_loss: 0.0850 - val_accuracy: 0.9690 - 7s/epoch - 152ms/step
+Epoch 9/15
+48/48 - 7s - loss: 0.0373 - accuracy: 0.9841 - val_loss: 0.0727 - val_accuracy: 0.9721 - 7s/epoch - 154ms/step
+Epoch 10/15
+48/48 - 7s - loss: 0.0604 - accuracy: 0.9801 - val_loss: 0.1673 - val_accuracy: 0.9536 - 7s/epoch - 146ms/step
+Epoch 11/15
+48/48 - 7s - loss: 0.1010 - accuracy: 0.9555 - val_loss: 0.0616 - val_accuracy: 0.9721 - 7s/epoch - 150ms/step
+Epoch 12/15
+48/48 - 7s - loss: 0.0403 - accuracy: 0.9847 - val_loss: 0.0727 - val_accuracy: 0.9721 - 7s/epoch - 142ms/step
+Epoch 13/15
+48/48 - 7s - loss: 0.0304 - accuracy: 0.9861 - val_loss: 0.0692 - val_accuracy: 0.9752 - 7s/epoch - 142ms/step
+Epoch 14/15
+48/48 - 7s - loss: 0.0352 - accuracy: 0.9854 - val_loss: 0.0741 - val_accuracy: 0.9783 - 7s/epoch - 146ms/step
+Epoch 15/15
+48/48 - 7s - loss: 0.0370 - accuracy: 0.9874 - val_loss: 0.0434 - val_accuracy: 0.9783 - 7s/epoch - 144ms/step
+FT 7 0.9876160990712074 0.9665700483091788 {'Potato___Early_blight': 1.0, 'Potato___Late_blight': 0.9867, 'Potato___healthy': 0.913}
+Epoch 1/15
+48/48 - 8s - loss: 0.5491 - accuracy: 0.7537 - val_loss: 0.1867 - val_accuracy: 0.9443 - 8s/epoch - 159ms/step
+Epoch 2/15
+48/48 - 6s - loss: 0.2248 - accuracy: 0.9084 - val_loss: 0.2267 - val_accuracy: 0.8978 - 6s/epoch - 119ms/step
+Epoch 3/15
+48/48 - 5s - loss: 0.1813 - accuracy: 0.9223 - val_loss: 0.2033 - val_accuracy: 0.9164 - 5s/epoch - 112ms/step
+Epoch 4/15
+48/48 - 5s - loss: 0.1435 - accuracy: 0.9449 - val_loss: 0.3573 - val_accuracy: 0.8700 - 5s/epoch - 114ms/step
+Epoch 5/15
+48/48 - 6s - loss: 0.1738 - accuracy: 0.9276 - val_loss: 0.1635 - val_accuracy: 0.9319 - 6s/epoch - 117ms/step
+Epoch 6/15
+48/48 - 5s - loss: 0.1627 - accuracy: 0.9329 - val_loss: 0.1838 - val_accuracy: 0.9257 - 5s/epoch - 113ms/step
+Epoch 7/15
+48/48 - 6s - loss: 0.1066 - accuracy: 0.9568 - val_loss: 0.1352 - val_accuracy: 0.9567 - 6s/epoch - 118ms/step
+Epoch 8/15
+48/48 - 6s - loss: 0.1077 - accuracy: 0.9655 - val_loss: 0.1449 - val_accuracy: 0.9350 - 6s/epoch - 135ms/step
+Epoch 9/15
+48/48 - 6s - loss: 0.1034 - accuracy: 0.9575 - val_loss: 0.1973 - val_accuracy: 0.9164 - 6s/epoch - 116ms/step
+Epoch 10/15
+48/48 - 6s - loss: 0.0863 - accuracy: 0.9668 - val_loss: 0.1376 - val_accuracy: 0.9598 - 6s/epoch - 121ms/step
+Epoch 11/15
+48/48 - 7s - loss: 0.1099 - accuracy: 0.9575 - val_loss: 0.0837 - val_accuracy: 0.9690 - 7s/epoch - 136ms/step
+Epoch 12/15
+48/48 - 8s - loss: 0.0962 - accuracy: 0.9628 - val_loss: 0.1199 - val_accuracy: 0.9598 - 8s/epoch - 165ms/step
+Epoch 13/15
+48/48 - 8s - loss: 0.1001 - accuracy: 0.9635 - val_loss: 0.0753 - val_accuracy: 0.9721 - 8s/epoch - 159ms/step
+Epoch 14/15
+48/48 - 6s - loss: 0.0752 - accuracy: 0.9741 - val_loss: 0.1387 - val_accuracy: 0.9598 - 6s/epoch - 133ms/step
+Epoch 15/15
+48/48 - 6s - loss: 0.0934 - accuracy: 0.9695 - val_loss: 0.2005 - val_accuracy: 0.9195 - 6s/epoch - 126ms/step
+Epoch 1/15
+48/48 - 8s - loss: 0.1114 - accuracy: 0.9615 - val_loss: 0.1316 - val_accuracy: 0.9567 - 8s/epoch - 168ms/step
+Epoch 2/15
+48/48 - 7s - loss: 0.0749 - accuracy: 0.9681 - val_loss: 0.0892 - val_accuracy: 0.9659 - 7s/epoch - 139ms/step
+Epoch 3/15
+48/48 - 7s - loss: 0.0527 - accuracy: 0.9807 - val_loss: 0.0736 - val_accuracy: 0.9783 - 7s/epoch - 141ms/step
+Epoch 4/15
+48/48 - 7s - loss: 0.0453 - accuracy: 0.9821 - val_loss: 0.1015 - val_accuracy: 0.9659 - 7s/epoch - 136ms/step
+Epoch 5/15
+48/48 - 7s - loss: 0.0424 - accuracy: 0.9821 - val_loss: 0.0801 - val_accuracy: 0.9690 - 7s/epoch - 138ms/step
+Epoch 6/15
+48/48 - 7s - loss: 0.0658 - accuracy: 0.9748 - val_loss: 0.0726 - val_accuracy: 0.9845 - 7s/epoch - 139ms/step
+Epoch 7/15
+48/48 - 7s - loss: 0.0370 - accuracy: 0.9821 - val_loss: 0.1052 - val_accuracy: 0.9721 - 7s/epoch - 137ms/step
+Epoch 8/15
+48/48 - 7s - loss: 0.0334 - accuracy: 0.9880 - val_loss: 0.0899 - val_accuracy: 0.9721 - 7s/epoch - 144ms/step
+Epoch 9/15
+48/48 - 7s - loss: 0.0458 - accuracy: 0.9827 - val_loss: 0.1299 - val_accuracy: 0.9690 - 7s/epoch - 137ms/step
+Epoch 10/15
+48/48 - 7s - loss: 0.0446 - accuracy: 0.9834 - val_loss: 0.0580 - val_accuracy: 0.9876 - 7s/epoch - 137ms/step
+Epoch 11/15
+48/48 - 7s - loss: 0.0545 - accuracy: 0.9794 - val_loss: 0.0690 - val_accuracy: 0.9783 - 7s/epoch - 138ms/step
+Epoch 12/15
+48/48 - 7s - loss: 0.0379 - accuracy: 0.9880 - val_loss: 0.0642 - val_accuracy: 0.9752 - 7s/epoch - 156ms/step
+Epoch 13/15
+48/48 - 7s - loss: 0.0382 - accuracy: 0.9807 - val_loss: 0.0611 - val_accuracy: 0.9752 - 7s/epoch - 145ms/step
+Epoch 14/15
+48/48 - 8s - loss: 0.0347 - accuracy: 0.9900 - val_loss: 0.0692 - val_accuracy: 0.9690 - 8s/epoch - 157ms/step
+2026-11-27 01:03:46.162560: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-11-27 01:03:46.162816: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-11-27 01:03:46.165733: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: /var/folders/z5/4kx1cjl50_93t32j5dnvynwr0000gn/T/tmpb1aix8y8
+2026-11-27 01:03:46.183821: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-11-27 01:03:46.183905: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: /var/folders/z5/4kx1cjl50_93t32j5dnvynwr0000gn/T/tmpb1aix8y8
+2026-11-27 01:03:46.221696: I tensorflow/compiler/mlir/mlir_graph_optimization_pass.cc:388] MLIR V1 optimization pass is not enabled
+2026-11-27 01:03:46.232222: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-11-27 01:03:46.547409: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: /var/folders/z5/4kx1cjl50_93t32j5dnvynwr0000gn/T/tmpb1aix8y8
+2026-11-27 01:03:46.649122: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 483389 microseconds.
+2026-11-27 01:03:46.779242: I tensorflow/compiler/mlir/tensorflow/utils/dump_mlir_util.cc:269] disabling MLIR crash reproducer, set env var `MLIR_CRASH_REPRODUCER_DIRECTORY` to enable.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 112, Total Ops 297, % non-converted = 37.71 %
+ * 112 ARITH ops
+
+- arith.constant:  112 occurrences  (f16: 110, i32: 2)
+
+
+
+  (f32: 10)
+  (f32: 35)
+  (f32: 17)
+  (f32: 110)
+  (f32: 2)
+  (f32: 1)
+  (f32: 1)
+  (f32: 4)
+  (f32: 1)
+  (f32: 1)
+FT 123 0.9845201238390093 0.9603747222794842 {'Potato___Early_blight': 1.0, 'Potato___Late_blight': 0.9733, 'Potato___healthy': 0.9565}
+DONE

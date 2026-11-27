@@ -2,3 +2,10 @@ __pycache__/
 .pycache_tmp/
 .DS_Store
 *.pyc
+
+# large / local-only
+potato_dataset.zip
+potato_model_old.keras
+experiments/results/*.keras
+ppt1/
+ppt2/

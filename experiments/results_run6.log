@@ -1,0 +1,77 @@
+/Users/dakshdedha/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Split counts: {"train": {"Potato___Early_blight": 700, "Potato___Late_blight": 700, "Potato___healthy": 106}, "val": {"Potato___Early_blight": 150, "Potato___Late_blight": 150, "Potato___healthy": 23}, "test": {"Potato___Early_blight": 150, "Potato___Late_blight": 150, "Potato___healthy": 23}}
+Epoch 1/20
+48/48 - 71s - loss: 1.8125 - accuracy: 0.6155 - val_loss: 0.3718 - val_accuracy: 0.8545 - lr: 5.0000e-04 - 71s/epoch - 1s/step
+Epoch 2/20
+48/48 - 39s - loss: 0.6523 - accuracy: 0.8121 - val_loss: 0.2667 - val_accuracy: 0.8916 - lr: 5.0000e-04 - 39s/epoch - 808ms/step
+Epoch 3/20
+48/48 - 42s - loss: 0.4234 - accuracy: 0.8526 - val_loss: 0.1641 - val_accuracy: 0.9319 - lr: 5.0000e-04 - 42s/epoch - 881ms/step
+Epoch 4/20
+48/48 - 42s - loss: 0.4287 - accuracy: 0.8652 - val_loss: 0.2234 - val_accuracy: 0.9195 - lr: 5.0000e-04 - 42s/epoch - 870ms/step
+Epoch 5/20
+48/48 - 40s - loss: 0.2938 - accuracy: 0.8805 - val_loss: 0.2097 - val_accuracy: 0.9226 - lr: 5.0000e-04 - 40s/epoch - 837ms/step
+Epoch 6/20
+48/48 - 41s - loss: 0.2333 - accuracy: 0.9137 - val_loss: 0.1564 - val_accuracy: 0.9381 - lr: 1.5000e-04 - 41s/epoch - 846ms/step
+Epoch 7/20
+48/48 - 46s - loss: 0.2456 - accuracy: 0.9084 - val_loss: 0.1528 - val_accuracy: 0.9319 - lr: 1.5000e-04 - 46s/epoch - 954ms/step
+Epoch 8/20
+48/48 - 54s - loss: 0.1955 - accuracy: 0.9203 - val_loss: 0.1329 - val_accuracy: 0.9474 - lr: 1.5000e-04 - 54s/epoch - 1s/step
+Epoch 9/20
+48/48 - 57s - loss: 0.1927 - accuracy: 0.9230 - val_loss: 0.1260 - val_accuracy: 0.9443 - lr: 1.5000e-04 - 57s/epoch - 1s/step
+Epoch 10/20
+48/48 - 64s - loss: 0.2356 - accuracy: 0.9130 - val_loss: 0.1203 - val_accuracy: 0.9505 - lr: 1.5000e-04 - 64s/epoch - 1s/step
+Epoch 11/20
+48/48 - 58s - loss: 0.2005 - accuracy: 0.9203 - val_loss: 0.1284 - val_accuracy: 0.9412 - lr: 1.5000e-04 - 58s/epoch - 1s/step
+Epoch 12/20
+48/48 - 61s - loss: 0.1661 - accuracy: 0.9349 - val_loss: 0.1088 - val_accuracy: 0.9536 - lr: 1.5000e-04 - 61s/epoch - 1s/step
+Epoch 13/20
+48/48 - 54s - loss: 0.1754 - accuracy: 0.9296 - val_loss: 0.1165 - val_accuracy: 0.9567 - lr: 1.5000e-04 - 54s/epoch - 1s/step
+Epoch 14/20
+48/48 - 61s - loss: 0.1654 - accuracy: 0.9349 - val_loss: 0.1073 - val_accuracy: 0.9567 - lr: 1.5000e-04 - 61s/epoch - 1s/step
+Epoch 15/20
+48/48 - 58s - loss: 0.2313 - accuracy: 0.9216 - val_loss: 0.1039 - val_accuracy: 0.9536 - lr: 1.5000e-04 - 58s/epoch - 1s/step
+Epoch 16/20
+48/48 - 60s - loss: 0.1779 - accuracy: 0.9363 - val_loss: 0.1151 - val_accuracy: 0.9536 - lr: 1.5000e-04 - 60s/epoch - 1s/step
+Epoch 17/20
+48/48 - 57s - loss: 0.1960 - accuracy: 0.9150 - val_loss: 0.1034 - val_accuracy: 0.9536 - lr: 1.5000e-04 - 57s/epoch - 1s/step
+Epoch 18/20
+48/48 - 59s - loss: 0.1767 - accuracy: 0.9329 - val_loss: 0.1260 - val_accuracy: 0.9474 - lr: 1.5000e-04 - 59s/epoch - 1s/step
+Epoch 19/20
+48/48 - 59s - loss: 0.1530 - accuracy: 0.9336 - val_loss: 0.0923 - val_accuracy: 0.9567 - lr: 1.5000e-04 - 59s/epoch - 1s/step
+Epoch 20/20
+48/48 - 56s - loss: 0.1651 - accuracy: 0.9316 - val_loss: 0.1069 - val_accuracy: 0.9474 - lr: 1.5000e-04 - 56s/epoch - 1s/step
+WARNING:absl:At this time, the v2.11+ optimizer `tf.keras.optimizers.Adam` runs slowly on M1/M2 Macs, please use the legacy Keras optimizer instead, located at `tf.keras.optimizers.legacy.Adam`.
+WARNING:absl:At this time, the v2.11+ optimizer `tf.keras.optimizers.RestoredOptimizer` runs slowly on M1/M2 Macs, please use the legacy Keras optimizer instead, located at `tf.keras.optimizers.legacy.RestoredOptimizer`.
+2026-11-27 10:18:54.467295: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-11-27 10:18:54.467468: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-11-27 10:18:54.469584: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: /var/folders/z5/4kx1cjl50_93t32j5dnvynwr0000gn/T/tmprwz1wz54
+2026-11-27 10:18:54.477259: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-11-27 10:18:54.477277: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: /var/folders/z5/4kx1cjl50_93t32j5dnvynwr0000gn/T/tmprwz1wz54
+2026-11-27 10:18:54.492753: I tensorflow/compiler/mlir/mlir_graph_optimization_pass.cc:388] MLIR V1 optimization pass is not enabled
+2026-11-27 10:18:54.497286: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-11-27 10:18:54.643133: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: /var/folders/z5/4kx1cjl50_93t32j5dnvynwr0000gn/T/tmprwz1wz54
+2026-11-27 10:18:54.689795: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 220212 microseconds.
+2026-11-27 10:18:54.759645: I tensorflow/compiler/mlir/tensorflow/utils/dump_mlir_util.cc:269] disabling MLIR crash reproducer, set env var `MLIR_CRASH_REPRODUCER_DIRECTORY` to enable.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 112, Total Ops 297, % non-converted = 37.71 %
+ * 112 ARITH ops
+
+- arith.constant:  112 occurrences  (f16: 110, i32: 2)
+
+
+
+  (f32: 10)
+  (f32: 35)
+  (f32: 17)
+  (f32: 110)
+  (f32: 2)
+  (f32: 1)
+  (f32: 1)
+  (f32: 4)
+  (f32: 1)
+  (f32: 1)
+VGG16 0.9442724458204335 0.9109899245170086 56.478355407714844 40.25142413998765
+DONE

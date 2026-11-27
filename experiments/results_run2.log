@@ -1,0 +1,10 @@
+/Users/dakshdedha/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Split counts: {"train": {"Potato___Early_blight": 700, "Potato___Late_blight": 700, "Potato___healthy": 106}, "val": {"Potato___Early_blight": 150, "Potato___Late_blight": 150, "Potato___healthy": 23}, "test": {"Potato___Early_blight": 150, "Potato___Late_blight": 150, "Potato___healthy": 23}}
+Epoch 1/20
+48/48 - 25s - loss: 1.0924 - accuracy: 0.4422 - val_loss: 0.9760 - val_accuracy: 0.4644 - lr: 0.0010 - 25s/epoch - 516ms/step
+Epoch 2/20
+48/48 - 18s - loss: 0.9780 - accuracy: 0.5651 - val_loss: 0.7722 - val_accuracy: 0.6254 - lr: 0.0010 - 18s/epoch - 371ms/step
+Epoch 3/20
+48/48 - 456s - loss: 0.8188 - accuracy: 0.5153 - val_loss: 0.6412 - val_accuracy: 0.6749 - lr: 0.0010 - 456s/epoch - 10s/step
+Epoch 4/20

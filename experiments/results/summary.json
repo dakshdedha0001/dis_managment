@@ -1,0 +1,125 @@
+{
+ "summary": [
+  {
+   "model": "Custom CNN (scratch)",
+   "seeds": 1,
+   "acc_mean": 0.9411764705882353,
+   "acc_std": 0.0,
+   "f1_mean": 0.9299837267515505,
+   "auc": 0.9982237301387841,
+   "params_m": 0.110147,
+   "size_mb": 0.47165489196777344,
+   "cpu_ms": 1.2088340000002695
+  },
+  {
+   "model": "VGG16",
+   "seeds": 1,
+   "acc_mean": 0.9442724458204335,
+   "acc_std": 0.0,
+   "f1_mean": 0.9109899245170086,
+   "auc": 0.9892426907933317,
+   "params_m": 14.780739,
+   "size_mb": 56.478355407714844,
+   "cpu_ms": 32.12779200000071
+  },
+  {
+   "model": "ResNet50",
+   "seeds": 1,
+   "acc_mean": 0.9752321981424149,
+   "acc_std": 0.0,
+   "f1_mean": 0.9576884187602084,
+   "auc": 0.9952824551115579,
+   "params_m": 23.850371,
+   "size_mb": 91.55873203277588,
+   "cpu_ms": 16.066520999999945
+  },
+  {
+   "model": "EfficientNetB0",
+   "seeds": 1,
+   "acc_mean": 0.9566563467492261,
+   "acc_std": 0.0,
+   "f1_mean": 0.9201372074253431,
+   "auc": 0.9946971600904749,
+   "params_m": 4.213926,
+   "size_mb": 16.802656173706055,
+   "cpu_ms": 6.087062499998908
+  },
+  {
+   "model": "MobileNetV2 (proposed)",
+   "seeds": 3,
+   "acc_mean": 0.9597523219814241,
+   "acc_std": 0.0025278531917266897,
+   "f1_mean": 0.9331421945912212,
+   "auc": 0.9956249011011514,
+   "params_m": 2.422339,
+   "size_mb": 11.01834774017334,
+   "cpu_ms": 3.2979994999990936
+  },
+  {
+   "model": "MobileNetV2 fine-tuned (proposed)",
+   "seeds": 3,
+   "acc_mean": 0.9814241486068113,
+   "acc_std": 0.0066880708961897335,
+   "f1_mean": 0.9562849966784667,
+   "auc": 0.9986041532862341,
+   "params_m": 2.422339,
+   "size_mb": 9.759525299072266,
+   "cpu_ms": 3.2979994999990936
+  }
+ ],
+ "best": {
+  "accuracy": 0.9721362229102167,
+  "macro_f1": 0.9419102194467374,
+  "roc_auc_ovr": 0.9982343414034793,
+  "per_class_recall": {
+   "Potato___Early_blight": 0.9867,
+   "Potato___Late_blight": 0.96,
+   "Potato___healthy": 0.9565
+  },
+  "per_class_precision": {
+   "Potato___Early_blight": 1.0,
+   "Potato___Late_blight": 0.9796,
+   "Potato___healthy": 0.7857
+  },
+  "confusion_matrix": [
+   [
+    148,
+    2,
+    0
+   ],
+   [
+    0,
+    144,
+    6
+   ],
+   [
+    0,
+    1,
+    22
+   ]
+  ],
+  "report": "                       precision    recall  f1-score   support\n\nPotato___Early_blight     1.0000    0.9867    0.9933       150\n Potato___Late_blight     0.9796    0.9600    0.9697       150\n     Potato___healthy     0.7857    0.9565    0.8627        23\n\n             accuracy                         0.9721       323\n            macro avg     0.9218    0.9677    0.9419       323\n         weighted avg     0.9753    0.9721    0.9730       323\n",
+  "size_mb": 9.759525299072266,
+  "cpu_latency_ms": 195.1239674500019,
+  "params": 2422339
+ },
+ "tflite_fp16_mb": 4.57708740234375,
+ "tflite_ms": 1.0662085000010535,
+ "split_counts": {
+  "train": {
+   "Potato___Early_blight": 700,
+   "Potato___Late_blight": 700,
+   "Potato___healthy": 106
+  },
+  "val": {
+   "Potato___Early_blight": 150,
+   "Potato___Late_blight": 150,
+   "Potato___healthy": 23
+  },
+  "test": {
+   "Potato___Early_blight": 150,
+   "Potato___Late_blight": 150,
+   "Potato___healthy": 23
+  }
+ }
+}
