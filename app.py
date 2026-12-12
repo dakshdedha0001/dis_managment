@@ -27,145 +27,9 @@ CLASS_FOLDERS = {
     "Healthy": "Potato___healthy",
 }
 
-# --- REFINED MULTILINGUAL AGRONOMIC DICTIONARY ---
-TRANSLATIONS = {
-    "English": {
-        "title": "Crop Disease Management",
-        "subtitle": "AI-Powered Plant Health & Multilingual Farmer Advisory System (Phase 1: Potato Specialist)",
-        "scan_title": "Leaf Scan & Diagnosis",
-        "select_crop": "Target Crop",
-        "select_lang": "Language / भाषा",
-        "upload_label": "Choose a leaf",
-        "dataset_tab": "Dataset Overview",
-        "train_tab": "Training Lab",
-        "reports_tab": "Model Reports",
-        "confidence": "Prediction Confidence",
-        "latency": "Inference Latency",
-        "risk_levels": {"Early Blight": "⚠️ Moderate Risk (Early Blight)", "Late Blight": "🚨 Critical High Risk (Late Blight)", "Healthy": "✅ Healthy Foliage"},
-        "summary": {
-            "Early Blight": "Concentric brown spots caused by Alternaria solani. Treat promptly to protect yield.",
-            "Late Blight": "Aggressive water-soaked dark lesions caused by Phytophthora infestans. Requires immediate spray within 48h.",
-            "Healthy": "Vibrant leaf with no detectable pathogen activity. Continue regular field monitoring."
-        },
-        "actions": {
-            "Early Blight": [
-                "Remove and safely discard infected lower leaves.",
-                "Apply Mancozeb or Copper fungicide sprays at 7-10 day intervals.",
-                "Use drip irrigation; avoid overhead sprinkler watering to keep leaves dry."
-            ],
-            "Late Blight": [
-                "Immediate Quarantine: Uproot and burn severely infected plants to prevent spore dispersal.",
-                "Spray systemic curative fungicide (Metalaxyl or Dimethomorph) immediately.",
-                "Ensure proper field drainage and avoid entering wet fields."
-            ],
-            "Healthy": [
-                "Perform scheduled crop scouting every 5-7 days.",
-                "Apply balanced N-P-K fertilizer and avoid excess nitrogen.",
-                "Keep farm tools clean between field visits."
-            ]
-        }
-    },
-    "हिंदी (Hindi)": {
-        "title": "फसल रोग प्रबंधन",
-        "subtitle": "एआई-आधारित पौध स्वास्थ्य एवं किसान सलाह प्रणाली (फेज 1: आलू फसल विशेषज्ञ)",
-        "scan_title": "पत्ती जांच एवं रोग निदान",
-        "select_crop": "फसल चुनें",
-        "select_lang": "भाषा चुनें",
-        "upload_label": "आलू पत्ती की फोटो अपलोड करें",
-        "dataset_tab": "डेटासेट विवरण",
-        "train_tab": "ट्रेनिंग लैब",
-        "reports_tab": "जांच रिपोर्ट एवं ग्राफ",
-        "confidence": "सटीकता (Confidence)",
-        "latency": "निदान समय",
-        "risk_levels": {"Early Blight": "⚠️ मध्यम जोखिम (अगेती झुलसा)", "Late Blight": "🚨 गंभीर उच्च जोखिम (पछेती झुलसा)", "Healthy": "✅ स्वस्थ पत्ती"},
-        "summary": {
-            "Early Blight": "अल्टरनेरिया सोलानी जनित गोल भूरे धब्बे। समय पर छिड़काव से फसल 40% नुकसान से बचती है।",
-            "Late Blight": "फाइटोफ्थोरा इन्फेस्टन्स जनित काले गीले धब्बे। 48 घंटे के भीतर फफूंदनाशक छिड़काव अति-आवश्यक है।",
-            "Healthy": "पत्ती पूरी तरह स्वस्थ है और कोई रोग नहीं है। नियमित देखभाल जारी रखें।"
-        },
-        "actions": {
-            "Early Blight": [
-                "संक्रमित निचली पत्तियों को तोड़कर खेत से दूर नष्ट करें।",
-                "7-10 दिन के अंतराल पर मैंकोजेब (Mancozeb) या कॉपर फफूंदनाशक का छिड़काव करें।",
-                "ड्रिप सिंचाई अपनाएं, पत्तियों पर ऊपर से पानी डालने से बचें।"
-            ],
-            "Late Blight": [
-                "तुरंत रोकथाम: गंभीर रूप से संक्रमित पौधों को उखाड़कर नष्ट करें ताकि रोग न फैले।",
-                "तुरंत मेटालैक्सिल (Metalaxyl) या डाइनमेथोमॉर्फ फफूंदनाशक का छिड़काव करें।",
-                "खेत में जलभराव न होने दें और गीली फसल में आवाजाही बंद रखें।"
-            ],
-            "Healthy": [
-                "हर 5-7 दिन में फसल का सामान्य निरीक्षण करते रहें।",
-                "संतुलित खाद (NPK) का उपयोग करें, अधिक यूरिया/नाइट्रोजन से बचें।",
-                "खेती के औजारों को समय-समय पर साफ रखें।"
-            ]
-        }
-    },
-    "ਪੰਜਾਬੀ (Punjabi)": {
-        "title": "ਫ਼ਸਲ ਰੋਗ ਪ੍ਰਬੰਧਨ",
-        "subtitle": "ਏ.ਆਈ. ਆਧਾਰਿਤ ਪੌਦਿਆਂ ਦੀ ਜਾਂਚ ਅਤੇ ਕਿਸਾਨ ਸਲਾਹ ਪ੍ਰਣਾਲੀ",
-        "scan_title": "ਪੱਤੇ ਦੀ ਜਾਂਚ",
-        "select_crop": "ਫ਼ਸਲ ਚੁਣੋ",
-        "select_lang": "ਭਾਸ਼ਾ ਚੁਣੋ",
-        "upload_label": "ਪੱਤੇ ਦੀ ਫੋਟੋ ਅਪਲੋਡ ਕਰੋ",
-        "dataset_tab": "ਡਾਟਾਸੈੱਟ",
-        "train_tab": "ਟ੍ਰੇਨਿੰਗ ਲੈਬ",
-        "reports_tab": "ਰਿਪੋਰਟਾਂ",
-        "confidence": "ਭਰੋਸਾ (Accuracy)",
-        "latency": "ਸਮਾਂ",
-        "risk_levels": {"Early Blight": "⚠️ ਦਰਮਿਆਨਾ ਖ਼ਤਰਾ (ਅਗੇਤਾ ਝੁਲਸ ਰੋਗ)", "Late Blight": "🚨 ਗੰਭੀਰ ਖ਼ਤਰਾ (ਪਛੇਤਾ ਝੁਲਸ ਰੋਗ)", "Healthy": "✅ ਤੰਦਰੁਸਤ ਪੱਤਾ"},
-        "summary": {
-            "Early Blight": "ਪੱਤਿਆਂ 'ਤੇ ਗੋਲ ਭੂਰੇ ਧੱਬੇ। ਸਮੇਂ ਸਿਰ ਸਪਰੇਅ ਨਾਲ ਫ਼ਸਲ ਬਚਾਈ ਜਾ ਸਕਦੀ ਹੈ।",
-            "Late Blight": "ਕਾਲੇ ਗਿੱਲੇ ਧੱਬੇ ਜੋ 48 ਘੰਟਿਆਂ ਵਿੱਚ ਤੇਜ਼ੀ ਨਾਲ ਫੈਲਦੇ ਹਨ। ਤੁਰੰਤ ਦਵਾਈ ਦੀ ਲੋੜ ਹੈ।",
-            "Healthy": "ਪੱਤਾ ਬਿਲਕੁਲ ਤੰਦਰੁਸਤ ਹੈ। ਨਿਯਮਿਤ ਦੇਖਭਾਲ ਜਾਰੀ ਰੱਖੋ।"
-        },
-        "actions": {
-            "Early Blight": [
-                "ਬਿਮਾਰੀ ਵਾਲੇ ਪੱਤਿਆਂ ਨੂੰ ਤੋੜ ਕੇ ਨਸ਼ਟ ਕਰੋ।",
-                "ਮੈਨਕੋਜ਼ੈਬ (Mancozeb) ਜਾਂ ਕਾਪਰ ਦਵਾਈ ਦਾ 7-10 ਦਿਨਾਂ ਬਾਅਦ ਛਿੜਕਾਅ ਕਰੋ।"
-            ],
-            "Late Blight": [
-                "ਤੁਰੰਤ ਬਚਾਅ: ਪ੍ਰਭਾਵਿਤ ਬੂਟਿਆਂ ਨੂੰ ਖੇਤ ਵਿੱਚੋਂ ਬਾਹਰ ਕੱਢੋ।",
-                "ਤੁਰੰਤ ਮੈਟਾਲੈਕਸਿਲ (Metalaxyl) ਦਵਾਈ ਦਾ ਛਿੜਕਾਅ ਕਰੋ।"
-            ],
-            "Healthy": [
-                "ਹਰ ਹਫ਼ਤੇ ਖੇਤ ਦਾ ਨਿਰੀਖਣ ਕਰਦੇ ਰਹੋ।"
-            ]
-        }
-    },
-    "मराठी (Marathi)": {
-        "title": "पीक रोग व्यवस्थापन",
-        "subtitle": "एआय-आधारित पीक रोग निदान व शेतकरी सल्ला प्रणाली",
-        "scan_title": "रोग निदान",
-        "select_crop": "पीक निवडा",
-        "select_lang": "भाषा निवडा",
-        "upload_label": "पानाचा फोटो अपलोड करा",
-        "dataset_tab": "डेटासेट",
-        "train_tab": "ट्रेनिंग लॅब",
-        "reports_tab": "अहवाल",
-        "confidence": "अचूकता",
-        "latency": "वेळ",
-        "risk_levels": {"Early Blight": "⚠️ मध्यम धोका (अगेती करपा)", "Late Blight": "🚨 गंभीर धोका (पछेती करपा)", "Healthy": "✅ निरोगी पान"},
-        "summary": {
-            "Early Blight": "पानांवर तपकिरी वर्तुळाकार ठिपके. योग्य वेळी फवारणी करा.",
-            "Late Blight": "पानांवर काळे डाग, रोग ४८ तासांत वेगाने पसरतो. त्वरित उपाययोजना आवश्यक.",
-            "Healthy": "पान पूर्णपणे निरोगी आहे. नियमित निरीक्षण सुरू ठेवा."
-        },
-        "actions": {
-            "Early Blight": [
-                "रोगग्रस्त पाने तोडून नष्ट करा.",
-                "मॅन्कोझेब किंवा कॉपरयुक्त बुरशीनाशकाची फवारणी करा."
-            ],
-            "Late Blight": [
-                "रोगग्रस्त झाडे शेतातून तात्काळ काढून नष्ट करा.",
-                "मेटालॅक्सिल बुरशीनाशकाची तातडीने फवारणी करा."
-            ],
-            "Healthy": [
-                "दर आठवड्याला पिकाची पाहणी करत राहा."
-            ]
-        }
-    }
-}
+import i18n
+
+MIN_CONFIDENCE = 70.0  # below this, ask for a clearer photo (same as the Android app)
 
 st.set_page_config(
     page_title="Crop Disease Management",
@@ -175,14 +39,9 @@ st.set_page_config(
 )
 
 import re, base64, io
-_EMOJI = re.compile("[\U0001F000-\U0001FAFF☀-➿️‍]+")
-def clean(text):
-    """Strip emoji so labels read as plain text."""
-    return _EMOJI.sub("", text).strip()
-
-HERO_LEAVES = [("Early Blight", "Potato___Early_blight", "001187a0-57ab-4329-baff-e7246a9edeb0___RS_Early.B 8178.JPG", "99.6%"),
-               ("Late Blight", "Potato___Late_blight", "0051e5e8-d1c4-4a84-bf3a-a426cdad6285___RS_LB 4640.JPG", "97.3%"),
-               ("Healthy", "Potato___healthy", "00fc2ee5-729f-4757-8aeb-65c3355874f2___RS_HL 1864.JPG", "94.2%")]
+HERO_LEAVES = [(0, "Potato___Early_blight", "001187a0-57ab-4329-baff-e7246a9edeb0___RS_Early.B 8178.JPG", "99.6%"),
+               (1, "Potato___Late_blight", "0051e5e8-d1c4-4a84-bf3a-a426cdad6285___RS_LB 4640.JPG", "97.3%"),
+               (2, "Potato___healthy", "00fc2ee5-729f-4757-8aeb-65c3355874f2___RS_HL 1864.JPG", "94.2%")]
 
 @st.cache_data(show_spinner=False)
 def leaf_b64(folder, name):
@@ -199,26 +58,54 @@ def leaf_b64(folder, name):
 # --- SIDEBAR ---
 with st.sidebar:
     st.markdown('<div class="brand"><span class="mark"></span><span>Crop<em>DM</em></span></div>', unsafe_allow_html=True)
-    selected_lang = st.selectbox("Language / भाषा", list(TRANSLATIONS.keys()), index=0)
-    T = TRANSLATIONS[selected_lang]
+    mode = st.selectbox("Language · भाषा · ਭਾਸ਼ਾ", range(len(i18n.MODES)), index=0,
+                        format_func=lambda i: i18n.MODES[i][0], key="mode")
+    _, LANG, LANG2 = i18n.MODES[mode]
+
+
+def t(key):
+    """Text in the chosen language."""
+    return i18n.get(key, LANG)
+
+
+def b(key, sep="<br>"):
+    """HTML text; in a bilingual mode the English line follows in smaller grey text."""
+    if LANG2 is None:
+        return t(key)
+    return f'{t(key)}{sep}<span class="en2">{i18n.get(key, LANG2)}</span>'
+
+
+def w(key):
+    """Plain-text label for widgets: 'local / English' in bilingual mode."""
+    return t(key) if LANG2 is None else f"{t(key)} / {i18n.get(key, LANG2)}"
+
+
+def disease(i, english_in_brackets=True):
+    name = t(f"d{i}")
+    if LANG != i18n.EN and english_in_brackets:
+        name += f" ({i18n.get(f'd{i}', i18n.EN)})"
+    return name
+
+
+with st.sidebar:
     st.markdown(
-        """
+        f"""
         <div class="spec">
-            <p class="eyebrow">Model card</p>
+            <p class="eyebrow">{t('model_card')}</p>
             <dl>
-                <dt>Backbone</dt><dd>MobileNetV2 · fine-tuned</dd>
-                <dt>Test accuracy</dt><dd>98.1% <span>± 0.7 · 3 seeds</span></dd>
+                <dt>{t('backbone')}</dt><dd>MobileNetV2 <span>· {t('fine_tuned')}</span></dd>
+                <dt>{t('test_acc')}</dt><dd>98.1% <span>± 0.7 · {t('three_runs')}</span></dd>
                 <dt>Macro F1 · ROC-AUC</dt><dd>0.956 <span>·</span> 0.9986</dd>
-                <dt>Size</dt><dd>9.8 MB <span>· 4.6 MB TFLite</span></dd>
-                <dt>CPU time</dt><dd>3.3 ms <span>per image</span></dd>
-                <dt>Test set</dt><dd>323 unseen images</dd>
+                <dt>{t('size')}</dt><dd>9.8 MB <span>· {t('app_size')}</span></dd>
+                <dt>{t('speed')}</dt><dd>3.3 ms <span>{t('per_photo').lower() if LANG == i18n.EN else t('per_photo')}</span></dd>
+                <dt>{t('test_set')}</dt><dd>{t('unseen')}</dd>
             </dl>
         </div>
         <div class="team">
-            <p class="eyebrow">Team</p>
+            <p class="eyebrow">{t('team')}</p>
             <p>Daksh Dedha <span>2K23CSUN01201</span></p>
             <p>Gaurav Negi <span>2K23CSUN01206</span></p>
-            <p class="mentor">Mentor · Dr. Urmila, Associate Professor, CST</p>
+            <p class="mentor">{t('mentor')}</p>
         </div>
         """,
         unsafe_allow_html=True,
@@ -313,6 +200,9 @@ st.markdown(
         .result .risk { font-family: 'IBM Plex Mono', monospace; color: var(--tone); font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; margin: 0; }
         .result h2 { font-size: 2.5rem !important; margin: 6px 0 8px !important; padding: 0 !important; }
         .result .summary { color: var(--muted); font-size: 0.98rem; line-height: 1.6; margin: 0 0 1.2rem; }
+        .en2 { display: block; color: var(--faint); font-size: 0.82em; font-weight: 400; font-style: normal; margin-top: 2px; }
+        .result .conf { color: var(--muted); font-size: 0.9rem; margin: 0 0 1rem; }
+        .result .note { color: var(--faint); font-size: 0.84rem; margin: 1rem 0 0; line-height: 1.5; }
         .result ol { margin: 0; padding-left: 0; list-style: none; counter-reset: step; }
         .result li { counter-increment: step; display: grid; grid-template-columns: 2rem 1fr; padding: 10px 0; border-top: 1px solid var(--line); color: var(--text); font-size: 0.95rem; }
         .result li::before { content: counter(step, decimal-leading-zero); font-family: 'IBM Plex Mono', monospace; color: var(--faint); font-size: 0.8rem; padding-top: 2px; }
@@ -325,33 +215,33 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-_title = T["title"].split(" ")
-title_html = (" ".join(_title[:-1]) + f" <em>{_title[-1]}</em>") if len(_title) > 1 else T["title"]
+_title = t("app_name").split(" ")
+title_html = (" ".join(_title[:-1]) + f" <em>{_title[-1]}</em>") if len(_title) > 1 else t("app_name")
 leaves_html = "".join(
-    f'<figure class="leaf"><img src="data:image/jpeg;base64,{leaf_b64(folder, name)}" alt="{lab}">'
-    f'<figcaption>{lab}<span>recall {rec}</span></figcaption></figure>'
-    for lab, folder, name, rec in HERO_LEAVES)
+    f'<figure class="leaf"><img src="data:image/jpeg;base64,{leaf_b64(folder, name)}" alt="{i18n.get(f"d{i}", i18n.EN)}">'
+    f'<figcaption>{disease(i, False)}<span>{rec} {t("recall")}</span></figcaption></figure>'
+    for i, folder, name, rec in HERO_LEAVES)
 st.markdown(
     f"""
     <section class="hero">
         <div class="hero-top">
-            <span class="chip"><i></i>Capstone ID 33</span>
-            <span class="chip">Manav Rachna University · 2026-27</span>
+            <span class="chip"><i></i>{t('chip_id')}</span>
+            <span class="chip">{t('chip_uni')}</span>
         </div>
         <div class="hero-grid">
             <div>
-                <p class="eyebrow">Potato leaf disease detection</p>
+                <p class="eyebrow">{t('hero_eyebrow')}</p>
                 <h1>{title_html}</h1>
-                <p class="lede">{T['subtitle']}</p>
+                <p class="lede">{b('lede')}</p>
                 <div class="facts">
-                    <div class="fact"><b>98.1%</b><small>test accuracy</small></div>
-                    <div class="fact"><b>9.8 MB</b><small>model size</small></div>
-                    <div class="fact"><b>3.3 ms</b><small>per image · CPU</small></div>
-                    <div class="fact"><b>4</b><small>languages</small></div>
+                    <div class="fact"><b>98.1%</b><small>{t('test_acc')}</small></div>
+                    <div class="fact"><b>9.8 MB</b><small>{t('model_size')}</small></div>
+                    <div class="fact"><b>3.3 ms</b><small>{t('per_photo')}</small></div>
+                    <div class="fact"><b>4</b><small>{t('languages')}</small></div>
                 </div>
             </div>
             <div class="specimens">
-                <div class="cap"><span class="eyebrow" style="margin:0">Fig. 1 · Classes</span><span class="eyebrow" style="margin:0">Held-out recall</span></div>
+                <div class="cap"><span class="eyebrow" style="margin:0">{t('fig_classes')}</span><span class="eyebrow" style="margin:0">{t('held_recall')}</span></div>
                 <div class="row">{leaves_html}</div>
             </div>
         </div>
@@ -386,93 +276,107 @@ def predict_leaf_disease(img):
     preds = model(tf.constant(arr)).numpy()[0]
     lat = (perf_counter() - t0) * 1000
     top_idx = int(np.argmax(preds))
-    label = CLASS_NAMES[top_idx]
     conf = float(preds[top_idx] * 100)
     scores = pd.DataFrame({
-        "Class Condition": CLASS_NAMES,
-        "Probability (%)": [float(p * 100) for p in preds]
+        w("col_class"): [disease(i) for i in range(len(CLASS_NAMES))],
+        w("col_prob"): [float(p * 100) for p in preds],
     })
-    return {"label": label, "conf": conf, "lat": lat, "scores": scores}
+    return {"idx": top_idx, "conf": conf, "lat": lat, "scores": scores}
 
 # --- TABS ---
-tab_diag, tab_data, tab_lab, tab_charts = st.tabs([T['scan_title'], T['dataset_tab'], T['train_tab'], T['reports_tab']])
+tab_diag, tab_data, tab_lab, tab_charts = st.tabs([w("tab_scan"), w("tab_data"), w("tab_train"), w("tab_reports")])
 
 with tab_diag:
     col_upload, col_result = st.columns([1, 1], gap="large")
 
     with col_upload:
-        st.markdown(f"### {clean(T['upload_label'])}")
-        input_type = st.radio("Input source", ["Camera", "Upload image", "Dataset sample"], index=2, horizontal=True)
+        st.markdown(f"### {b('choose_leaf', sep=' ')}", unsafe_allow_html=True)
+        sources = ["take_photo", "upload", "sample"]
+        input_type = st.radio(w("src_label"), sources, index=2, horizontal=True, format_func=w, key="source")
 
         leaf_img = None
-        img_name = ""
 
-        if input_type == "Camera":
-            camera_file = st.camera_input("Take a photo of the potato leaf", label_visibility="collapsed")
+        if input_type == "take_photo":
+            camera_file = st.camera_input(w("take_photo"), label_visibility="collapsed")
             if camera_file:
                 leaf_img = Image.open(camera_file)
-                img_name = "Camera photo"
-        elif input_type == "Upload image":
-            uploaded = st.file_uploader("Upload leaf JPG/PNG", type=["jpg", "jpeg", "png"], label_visibility="collapsed")
+        elif input_type == "upload":
+            uploaded = st.file_uploader(w("upload"), type=["jpg", "jpeg", "png"], label_visibility="collapsed")
             if uploaded:
                 leaf_img = Image.open(uploaded)
-                img_name = uploaded.name
         else:
             c1, c2 = st.columns(2)
-            selected_class = c1.selectbox("Condition", list(CLASS_FOLDERS.keys()))
-            class_dir = DATASET_DIR / CLASS_FOLDERS[selected_class]
+            selected_class = c1.selectbox(w("condition"), range(len(CLASS_NAMES)), format_func=disease, key="cls")
+            class_dir = DATASET_DIR / CLASS_FOLDERS[CLASS_NAMES[selected_class]]
             if class_dir.exists():
                 samples = sorted(list(class_dir.glob("*.*")))[:8]
                 if samples:
-                    picked_file = c2.selectbox("Sample", samples, format_func=lambda x: f"Leaf {samples.index(x) + 1}")
-                    leaf_img = Image.open(picked_file)
-                    img_name = picked_file.name
+                    pick = c2.selectbox(w("leaf"), range(len(samples)), format_func=lambda k: f"{t('leaf')} {k + 1}",
+                                        key=f"sample{selected_class}")
+                    leaf_img = Image.open(samples[pick])
 
         if leaf_img:
             st.image(leaf_img, width="stretch")
         else:
-            st.caption("Take a photo, upload an image or pick a dataset sample to start.")
+            st.caption(w("start_hint"))
 
     with col_result:
-        st.markdown("### Diagnosis & treatment")
+        st.markdown(f"### {b('diag_heading', sep=' ')}", unsafe_allow_html=True)
         if leaf_img and model:
             res = predict_leaf_disease(leaf_img)
-            label = res["label"]
-            risk_label = clean(T["risk_levels"].get(label, label))
-            tone = {"Early Blight": "#A8741A", "Late Blight": "#B4432F", "Healthy": "#2F5D3A"}[label]
-            actions_html = "".join(f"<li>{act}</li>" for act in T["actions"].get(label, []))
-
-            st.markdown(
-                f"""
-                <div class="result" style="--tone: {tone};">
-                    <p class="risk">{risk_label}</p>
-                    <h2>{label}</h2>
-                    <p class="summary">{T['summary'].get(label, '')}</p>
-                    <p class="eyebrow">Treatment plan</p>
-                    <ol>{actions_html}</ol>
-                </div>
-                """,
-                unsafe_allow_html=True,
-            )
+            idx = res["idx"]
+            if res["conf"] < MIN_CONFIDENCE:
+                st.markdown(
+                    f"""
+                    <div class="result" style="--tone: #A8741A;">
+                        <h2>{b('unclear_title')}</h2>
+                        <p class="summary">{b('unclear_msg')}</p>
+                        <p class="note">{b('tip')}</p>
+                    </div>
+                    """,
+                    unsafe_allow_html=True,
+                )
+            else:
+                tone = ["#A8741A", "#B4432F", "#2F5D3A"][idx]
+                steps_html = "".join(f"<li><span>{b(f'a{idx}{k}')}</span></li>" for k in range(3))
+                sure = "sure_high" if res["conf"] >= 90 else "sure_mid"
+                conf_line = f"{t('confidence')}: {res['conf']:.0f}% ({t(sure)})"
+                if LANG2 is not None:
+                    conf_line += (f'<span class="en2">{i18n.get("confidence", LANG2)}: {res["conf"]:.0f}% '
+                                  f'({i18n.get(sure, LANG2)})</span>')
+                st.markdown(
+                    f"""
+                    <div class="result" style="--tone: {tone};">
+                        <p class="risk">{t(f'risk{idx}')}</p>
+                        <h2>{disease(idx)}</h2>
+                        <p class="summary">{b(f'sum{idx}')}</p>
+                        <p class="conf">{conf_line}</p>
+                        <p class="eyebrow">{b('what_to_do', sep=' · ')}</p>
+                        <ol>{steps_html}</ol>
+                        <p class="note">{b('disclaimer')}</p>
+                    </div>
+                    """,
+                    unsafe_allow_html=True,
+                )
 
             m_col1, m_col2 = st.columns(2)
-            m_col1.metric(T["confidence"], f"{res['conf']:.1f}%")
-            m_col2.metric(T["latency"], f"{res['lat']:.1f} ms")
+            m_col1.metric(w("confidence"), f"{res['conf']:.1f}%")
+            m_col2.metric(w("time_taken"), f"{res['lat']:.1f} ms")
 
-            st.markdown("#### Probability by class")
+            st.markdown(f"#### {b('prob_heading', sep=' ')}", unsafe_allow_html=True)
             st.dataframe(
                 res["scores"],
                 hide_index=True,
                 width="stretch",
-                column_config={"Probability (%)": st.column_config.ProgressColumn("Probability (%)", min_value=0, max_value=100, format="%.1f%%")},
+                column_config={w("col_prob"): st.column_config.ProgressColumn(w("col_prob"), min_value=0, max_value=100, format="%.1f%%")},
             )
 
 def stat_row(items):
     st.markdown('<div class="facts" style="margin:0 0 1.6rem;border:none;padding:0">' + "".join(
-        f'<div class="fact"><b>{v}</b><small>{l}</small></div>' for v, l in items) + "</div>", unsafe_allow_html=True)
+        f'<div class="fact"><b>{v}</b><small>{b(l)}</small></div>' for v, l in items) + "</div>", unsafe_allow_html=True)
 
 def notes(rows):
-    st.markdown('<div class="notes">' + "".join(f"<div><p class='eyebrow'>{k}</p><p>{v}</p></div>" for k, v in rows) + "</div>",
+    st.markdown('<div class="notes">' + "".join(f"<div><p class='eyebrow'>{b(k, sep=' · ')}</p><p>{v}</p></div>" for k, v in rows) + "</div>",
                 unsafe_allow_html=True)
 
 st.markdown("""<style>
@@ -483,46 +387,46 @@ st.markdown("""<style>
 </style>""", unsafe_allow_html=True)
 
 with tab_data:
-    st.markdown("### PlantVillage potato leaves")
-    st.markdown('<p class="tab-intro">A public, expert-labelled benchmark. The split is fixed and stratified, so every model in this project was trained and tested on exactly the same images.</p>', unsafe_allow_html=True)
-    stat_row([("2,152", "images"), ("3", "classes"), ("1,506", "train"), ("323", "validation"), ("323", "test")])
+    st.markdown(f"### {b('data_h', sep=' ')}", unsafe_allow_html=True)
+    st.markdown(f'<p class="tab-intro">{b("data_intro")}</p>', unsafe_allow_html=True)
+    stat_row([("2,152", "s_images"), ("3", "s_classes"), ("1,506", "s_train"), ("323", "s_val"), ("323", "s_test")])
     c1, c2 = st.columns([1.35, 1], gap="large")
     if (BASE_DIR / "figures" / "app" / "dataset_split.png").exists():
         c1.image(str(BASE_DIR / "figures" / "app" / "dataset_split.png"), width="stretch")
     with c2:
-        notes([("Classes", "Early Blight 1,000 · Late Blight 1,000 · Healthy 152"),
-               ("Split", "Stratified 70 / 15 / 15 with a fixed seed; file list saved in splits.csv"),
-               ("Imbalance", "Healthy is small, so balanced class weights (about 4.7×) are used in training"),
-               ("Augmentation", "Random flip, ±20° rotation, 15% zoom and shift to mimic phone photos")])
+        notes([("n_classes", f"{disease(0, False)} 1,000 · {disease(1, False)} 1,000 · {disease(2, False)} 152"),
+               ("n_split", b("v_split")), ("n_imb", b("v_imb")), ("n_aug", b("v_aug"))])
 
 with tab_lab:
-    st.markdown("### Training setup")
-    st.markdown('<p class="tab-intro">Transfer learning from ImageNet, trained in two stages so the pretrained features are not destroyed.</p>', unsafe_allow_html=True)
-    stat_row([("2.42 M", "parameters"), ("128×128", "input"), ("2", "training stages"), ("3", "random seeds")])
+    st.markdown(f"### {b('train_h', sep=' ')}", unsafe_allow_html=True)
+    st.markdown(f'<p class="tab-intro">{b("train_intro")}</p>', unsafe_allow_html=True)
+    stat_row([("2.42 M", "s_params"), ("128×128", "s_input"), ("2", "s_stages"), ("3", "s_runs")])
     if TRAINING_CURVES.exists():
         st.image(str(TRAINING_CURVES), width="stretch")
-        st.caption("Seed 42 · accuracy and loss · fine-tuning starts at epoch 11; early stopping restores the best epoch")
+        st.caption(w("curves_cap"))
     c1, c2 = st.columns(2, gap="large")
     with c1:
-        notes([("Architecture", "Input 128×128 → augmentation → MobileNetV2 → global average pool → Dense 128 + Dropout 0.3 → Softmax (3)"),
-               ("Stage 1", "Backbone frozen, only the new head is trained (Adam, lr 5e-4)")])
+        notes([("n_arch", b("v_arch")), ("n_st1", b("v_st1"))])
     with c2:
-        notes([("Stage 2", "Last 30 layers unfrozen at lr 1e-5; BatchNorm stays frozen"),
-               ("Stopping", "Early stopping on validation loss; the test set is never used for any decision")])
+        notes([("n_st2", b("v_st2")), ("n_stop", b("v_stop"))])
 
 with tab_charts:
-    st.markdown("### Evaluation on unseen images")
-    st.markdown('<p class="tab-intro">All numbers come from the 323-image test set. Accuracy is the mean of three training runs, not the best one.</p>', unsafe_allow_html=True)
-    stat_row([("98.1%", "accuracy ± 0.7"), ("0.956", "macro F1"), ("0.9986", "ROC-AUC"), ("97.3%", "Late Blight recall")])
+    st.markdown(f"### {b('rep_h', sep=' ')}", unsafe_allow_html=True)
+    st.markdown(f'<p class="tab-intro">{b("rep_intro")}</p>', unsafe_allow_html=True)
+    st.markdown('<div class="facts" style="margin:0 0 1.6rem;border:none;padding:0">'
+                f'<div class="fact"><b>98.1%</b><small>{b("s_acc_pm")}</small></div>'
+                '<div class="fact"><b>0.956</b><small>macro F1</small></div>'
+                '<div class="fact"><b>0.9986</b><small>ROC-AUC</small></div>'
+                f'<div class="fact"><b>97.3%</b><small>{b("lb_recall")}</small></div></div>', unsafe_allow_html=True)
     r1, r2 = st.columns(2, gap="large")
     if CONFUSION_MATRIX.exists():
         r1.image(str(CONFUSION_MATRIX), width="stretch")
-        r1.caption("314 of 323 correct (seed 42). Main error: 6 Late Blight leaves called Healthy.")
+        r1.caption(w("cm_cap"))
     if ROC_CURVE.exists():
         r2.image(str(ROC_CURVE), width="stretch")
-        r2.caption("Every class has AUC above 0.99.")
-    st.markdown("### Six models, same conditions")
-    st.markdown('<p class="tab-intro">Same split, augmentation, head and training budget for every model. Ours is the most accurate while staying small and fast.</p>', unsafe_allow_html=True)
+        r2.caption(w("roc_cap"))
+    st.markdown(f"### {b('bench_h', sep=' ')}", unsafe_allow_html=True)
+    st.markdown(f'<p class="tab-intro">{b("bench_intro")}</p>', unsafe_allow_html=True)
     if BENCHMARK_CHART.exists():
         st.image(str(BENCHMARK_CHART), width="stretch")
-        st.caption("CPU time = median of 200 single-image runs, one model at a time")
+        st.caption(w("bench_cap"))
